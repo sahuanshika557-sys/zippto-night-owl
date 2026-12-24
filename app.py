@@ -1,5 +1,9 @@
 import pandas as pd
 import streamlit as st
+import os
+
+_read = pd.read_csv
+pd.read_csv = lambda p, **k: _read(p if os.path.exists(p) else os.path.basename(p), **k)
 
 st.set_page_config(page_title="Zippto Night Owl", layout="wide")
 LAUNCH = pd.Timestamp("2026-09-28")
