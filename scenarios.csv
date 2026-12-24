@@ -1,0 +1,9 @@
+policy,city,orders,variable_margin,store_cost,profit,breakeven_orders_per_store_night,actual_orders_per_store_night
+Charge Rs 25 night fee to all,Bengaluru,9506.363,587783.9076,515200.0,72583.9076,37.1984,42.4391
+Charge Rs 25 night fee to all,Gurugram,4792.3644,292710.6812,515200.0,-222489.3188,37.6564,21.3945
+Charge Rs 25 night fee to all,Hyderabad,4834.5613,305920.1273,515200.0,-209279.8727,36.3477,21.5829
+Charge Rs 25 night fee to all,Mumbai,8172.1366,506119.4126,515200.0,-9080.5874,37.1373,36.4828
+Free night delivery to all,Bengaluru,10628.4008,407822.349,515200.0,-107377.651,59.9411,47.4482
+Free night delivery to all,Gurugram,5681.4864,207328.919,515200.0,-307871.081,63.0275,25.3638
+Free night delivery to all,Hyderabad,5285.3351,197195.7332,515200.0,-318004.2668,61.6457,23.5952
+Free night delivery to all,Mumbai,9766.4234,356136.9516,515200.0,-159063.0484,63.0734,43.6001
