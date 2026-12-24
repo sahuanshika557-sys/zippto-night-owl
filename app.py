@@ -67,9 +67,9 @@ with overview:
     st.bar_chart(f.groupby("hour").margin.mean())
     left, right = st.columns(2)
     left.subheader("Weekly orders")
-    left.line_chart(f.groupby(["week", "period"]).size().unstack())
+    left.bar_chart(f.groupby(["week", "period"]).size().unstack(), stack=False)
     right.subheader("Weekly margin per order (Rs)")
-    right.line_chart(f.groupby(["week", "period"]).margin.mean().unstack())
+    right.bar_chart(f.groupby(["week", "period"]).margin.mean().unstack(), stack=False)
     st.subheader("City x day/night")
     st.dataframe(table(f, ["city", "period"]))
     st.caption("Margin = 22% x (GMV - discount) + delivery fee - rider - packaging - night store cost. "
